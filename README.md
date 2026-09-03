@@ -1,6 +1,8 @@
 - chezmoi
 - Zsh for interactive / Bash for script
   - Oh My Zsh
+    - Plugins: Check .zshrc
+    - Themes: Lean Powerlevel10k + Catppuccin Machiato Theme
 - Hyprland
 - Neovim
 - Alacritty
