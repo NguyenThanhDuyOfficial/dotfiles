@@ -1,0 +1,11 @@
+- chezmoi
+- Zsh for interactive / Bash for script
+  - Oh My Zsh
+- Hyprland
+- Neovim
+- Alacritty
+- Tmux
+- Mpv
+- Quickshell
+- Yazi
+- ansinews
